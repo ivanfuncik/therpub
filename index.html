@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mirenza Foods &amp; Coffee | Novi Sad</title>
-  <meta name="description" content="Doručak od 7 ujutro, brunch, bowl-ovi, obroci, ceđeni sokovi i kafa. Mirenza Foods &amp; Coffee, Novi Sad. Demo sajt.">
+  <title>The R Pub | Novi Sad</title>
+  <meta name="description" content="Doručak od 7 ujutro, brunch, bowl-ovi, obroci, ceđeni sokovi i kafa. The R Pub, Novi Sad. Demo sajt.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
@@ -16,16 +16,22 @@
 
   <header class="header" id="header">
     <div class="wrap header__inner">
-      <a href="#top" class="logo" aria-label="Mirenza">
-        <!-- TODO: zameniti tekstualni logo sa <img src="assets/logo.svg" alt="Mirenza"> kad stigne -->
-        MIRENZA<span class="logo__dot" aria-hidden="true"></span>
+      <a href="#top" class="logo logo--img" aria-label="The R Pub">
+        <!-- Privremeni logo (demo). Zameniti pravim logom kad ga klijent pošalje. -->
+        <img src="assets/logo.svg" alt="The R Pub" width="210" height="56">
       </a>
 
-      <nav class="nav" data-i18n-attr="aria-label:navLabel" aria-label="Glavna navigacija">
+      <nav class="nav" id="nav" data-i18n-attr="aria-label:navLabel" aria-label="Glavna navigacija">
         <a href="#meni" data-i18n="navMenu">Meni</a>
         <a href="#o-nama" data-i18n="navAbout">O nama</a>
         <a href="#galerija" data-i18n="navGallery">Galerija</a>
         <a href="#pitanja" data-i18n="navFaq">Pitanja</a>
+        <a href="#reservation-form" data-reserve data-i18n="navReserve">Rezervacije</a>
+        <!-- Prekidač jezika unutar hamburger menija (samo na telefonu) -->
+        <div class="lang lang--menu" role="group" data-active="sr" data-i18n-attr="aria-label:langLabel" aria-label="Jezik">
+          <button type="button" class="lang__btn" data-lang="sr" aria-pressed="true">SR</button>
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
       </nav>
 
       <div class="header__right">
@@ -33,6 +39,12 @@
           <span class="header__call-text" data-i18n="headerContact">Kontaktiraj nas</span>
           <svg class="btn-pill__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>
         </a>
+        <!-- Hamburger: vidi se samo na telefonu, otvara .nav kao padajući meni -->
+        <button type="button" class="burger" aria-controls="nav" aria-expanded="false" data-i18n-attr="aria-label:navToggle" aria-label="Meni">
+          <span class="burger__line" aria-hidden="true"></span>
+          <span class="burger__line" aria-hidden="true"></span>
+          <span class="burger__line" aria-hidden="true"></span>
+        </button>
       </div>
     </div>
 
@@ -55,15 +67,12 @@
             <span data-i18n="heroEyebrow">Bulevar Evrope 99, Novi Sad</span>
           </p>
           <h1 class="hero__title">
-            <span data-i18n="heroT1">Mirenza, dnevni lokal </span><em data-i18n="heroEm">za ceo tvoj dan</em>
+            <span data-i18n="heroT1">The R Pub, dnevni lokal </span><em data-i18n="heroEm">za ceo tvoj dan</em>
           </h1>
           <p class="hero__lead" data-i18n="heroSub">Sveža peciva iz naše male pekare, brunch, bowl-ovi, obroci i ceđeni sokovi. Od jutarnje kafe do večeri, sa baštom.</p>
           <div class="hero__cta">
             <a href="#meni" class="btn-pill btn-pill--honey" data-i18n="heroMenu">Pogledaj meni</a>
-            <a href="#" class="btn-wolt" data-i18n-attr="aria-label:heroWoltAria" aria-label="Poruči na Woltu">
-              <span data-i18n="heroWolt">Poruči na</span>
-              <svg class="btn-wolt__logo" viewBox="0 0 720 262" aria-hidden="true" focusable="false"><path d="M411.996 159.402c-12.655-9.343-18.116-26.236-13.633-52.765.14-.84.502-2.324.98-4.138-2.635-1.049-5.617-1.498-8.976-1.498-29.86 0-46.485 50.303-46.485 97.062 0 24.374 9.528 36.655 23.763 36.655 19.738 0 37.879-34.26 44.351-75.316m246.149-47.158s-14.268 68.612-14.268 93.99c0 17.638 8.218 23.682 18.37 23.682 12.837 0 24.623-8.102 35.6-28.21 2.52-4.615 11.736-1.727 16.57 3.835 2.106 2.426-.318 7.317-3.638 12.913C694.144 246.502 670.643 262 646.225 262c-26.6 0-42.953-12.398-47.05-43.758C583.917 242.244 559.498 262 531.516 262c-34.02 0-48.5-18.827-48.5-52.607 0-22.281 7.505-60.23 7.505-60.23-9.966 8.981-21.522 15.475-34.824 18.172C442.624 228.594 407.632 262 360.613 262c-39.819 0-67.176-20.926-67.176-71.113 0-61.952 39.45-117.15 101.346-117.15 35.243 0 60.825 18.91 63.078 62.92 14.492-2.446 27.884-12.369 39.545-26.498 5.248-33.237 12.748-71.145 17.325-92.536.953-4.45 2.579-12.797 10.504-15.267 8.87-2.768 21.537-3.256 34.857-.608 7.384 1.467 9.261 8.367 9.261 14.533 0 16.397-7.769 52.57-21.278 85.1-9.574 36.262-16.142 72.442-16.142 101.05 0 20.673 6.84 27.485 18.309 27.485 18.72 0 40.466-26.001 50.939-61.226 1.626-16.944 5.916-44.198 8.068-54.357-11.597.557-19.01.894-19.01.894-6.034.221-11.883-2.323-11.586-7.71.394-7.096 1.37-13.925 2.565-18.734 1.196-4.809 3.938-7.793 9.768-7.896 6.255-.11 15.25-.037 24.516.185 3.122-17.875 5.746-31.825 8.266-43.421 1.007-4.641 5.35-7.313 9.82-7.815 5.35-.6 21.291-.487 28.23 1.196 6.986 1.698 9.913 7.185 8.702 12.735-2.472 11.303-7.526 39.04-7.526 39.04a6147.07 6147.07 0 0 1 46.66 2.252c7.475.335 11.327 4.544 10.131 11.125-2.016 11.055-10.246 14.608-21.875 14.875-13.262.304-27.21.731-39.765 1.185M299.32 23.772c0 77.229-41.424 237.729-105.603 237.729-48.42 0-58.144-54.148-60.644-123.13-24.267 52.943-37.112 80.43-53.148 107.952C72.35 259.32 63.246 262 53.302 262c-8.757 0-31.342-2.926-36.603-6.19-5.261-3.262-8.153-6.21-10.73-18.68-11.925-57.698-4.212-132.317 7.642-191.802 2.071-10.393 4.737-15.415 11.917-20.121 7.659-5.019 24.632-5.373 35.686-5.566 5.868-.103 9.279 4.121 7.803 11.274-10.677 51.94-23.21 123.105-13.445 196.466 0 0 36.936-73.192 75.224-164.314 7.685-18.291 9.405-24.297 16.715-25.917 9.568-2.12 16.467-2.13 26.102-.959 6.357.774 9.553 2.432 9.309 11.24-.667 23.745-2.257 50.615-2.257 78.511 0 47.204 5.064 100.27 23.246 100.27 24.419 0 45.87-113.537 38.294-211.097-.524-6.738 1.912-13.583 9.113-14.33C254.925.412 262.227 0 270.457 0c18.748 0 28.864 3.343 28.864 23.772"/></svg>
-            </a>
+            <a href="#reservation-form" class="btn-pill btn-pill--light" data-reserve data-i18n="heroReserve">Rezerviši sto</a>
           </div>
           <div class="hero__hours">
             <p class="hero__hours-label" data-i18n="kHours">Radno vreme</p>
@@ -76,7 +85,7 @@
         </div>
         <div class="collage">
           <div class="collage__frame" aria-hidden="true"></div>
-          <img class="collage__arch collage__img" src="assets/enterijer.jpg" width="1200" height="1600" alt="Enterijer Mirenze: stakleni krov, viseće biljke, šank i drveni stolovi" data-i18n-attr="alt:heroAlt" fetchpriority="high">
+          <img class="collage__arch collage__img" src="assets/enterijer.jpg" width="1200" height="1600" alt="Enterijer R Pub-a: stakleni krov, viseće biljke, šank i drveni stolovi" data-i18n-attr="alt:heroAlt" fetchpriority="high">
           <div class="collage__sticker" data-i18n="sticker">Od 2005. tu za tebe</div>
         </div>
       </div>
@@ -143,7 +152,13 @@
         </div>
         <!-- Navigacija menija: pretraga, grupe kategorija i filteri ishrane (lepi se ispod headera) -->
         <nav class="menu-nav" id="menu-nav" data-i18n-attr="aria-label:filterLabel" aria-label="Kategorije menija">
-          <div class="menu-tabs" id="menu-filters"></div>
+          <!-- Na telefonu je samo ova traka zalepljena ispod headera; lupa vraća na pretragu -->
+          <div class="menu-nav__bar" id="menu-bar">
+            <button type="button" class="menu-jump" id="menu-jump" data-i18n-attr="aria-label:searchLabel" aria-label="Pretraži meni">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            </button>
+            <div class="menu-tabs" id="menu-filters"></div>
+          </div>
           <div class="menu-nav__row">
             <label class="menu-search">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -171,13 +186,13 @@
       <div class="wrap two-col two-col--even">
         <div>
           <p class="label" data-i18n="aboutLabel">Naša priča</p>
-          <h2 class="h2"><span data-i18n="aboutT1">Mirenza je počela </span><em data-i18n="aboutEm">od putovanja</em></h2>
+          <h2 class="h2"><span data-i18n="aboutT1">The R Pub je počeo </span><em data-i18n="aboutEm">od putovanja</em></h2>
           <div class="about__text">
-            <p data-i18n="a1">Mirenza je nastala iz jednostavne ideje: da u kraju postoji mesto gde možeš da svratiš u svako doba dana.</p>
-            <p data-i18n="a2">Inspiraciju smo nalazili na putovanjima, u malim kafeima i pekarama koje rade od jutra do večeri. Odatle je krenula ideja za Mirenzu.</p>
+            <p data-i18n="a1">The R Pub je nastao iz jednostavne ideje: da u kraju postoji mesto gde možeš da svratiš u svako doba dana.</p>
+            <p data-i18n="a2">Inspiraciju smo nalazili na putovanjima, u malim kafeima i pekarama koje rade od jutra do večeri. Odatle je krenula ideja za The R Pub.</p>
             <p data-i18n="aBakery">Od 7 ujutro radi naša mala pekara. Peciva od raznih vrsta brašna, bez aditiva, sveža svako jutro.</p>
             <p data-i18n="a3">Kod pića su u fokusu ceđeni sokovi, miksevi i kafa. Nemamo koktele ni žestinu. Imamo craft pivo i vino.</p>
-            <p data-i18n="a4">Mirenza je dnevni lokal. Noću nema svirki. Imamo i baštu.</p>
+            <p data-i18n="a4">The R Pub je dnevni lokal. Noću nema svirki. Imamo i baštu.</p>
           </div>
           <div class="facts">
             <div class="fact"><b data-i18n="f1b">Ceo dan</b><span data-i18n="f1s">od jutra do večeri</span></div>
@@ -189,10 +204,10 @@
         </div>
         <div class="about__images">
           <!-- Fotografije su privremene (demo) -->
-          <img class="about__img1 about__photo" src="assets/o-nama/peciva.jpg" width="480" height="640" loading="lazy" alt="Poslužavnici sa sveže pečenim pecivima iz Mirenzine pekare" data-i18n-attr="alt:aboutPhoto1">
+          <img class="about__img1 about__photo" src="assets/o-nama/peciva.jpg" width="480" height="640" loading="lazy" alt="Poslužavnici sa sveže pečenim pecivima iz naše kuhinje" data-i18n-attr="alt:aboutPhoto1">
           <!-- TODO: zameniti fotografijom bašte kad je klijent pošalje -->
-          <img class="about__img2 about__photo" src="assets/o-nama/pistaccino.jpg" width="512" height="640" loading="lazy" alt="Pistaccino na stolu u Mirenzi" data-i18n-attr="alt:aboutPhoto2">
-          <div class="about__ring" aria-hidden="true"><span class="logo about__ring-logo">MIRENZA<span class="logo__dot"></span></span></div>
+          <img class="about__img2 about__photo" src="assets/o-nama/pistaccino.jpg" width="512" height="640" loading="lazy" alt="Pistaccino na stolu u R Pub-u" data-i18n-attr="alt:aboutPhoto2">
+          <div class="about__ring" aria-hidden="true"><img class="about__ring-img" src="assets/logo-znak.svg" alt="" width="120" height="120"></div>
         </div>
       </div>
     </section>
@@ -203,7 +218,7 @@
         <div class="section-head">
           <div>
             <p class="label" data-i18n="galLabel">Enterijer i hrana</p>
-            <h2 class="h2"><span data-i18n="galT1">Kako izgleda </span><em data-i18n="galEm">Mirenza</em></h2>
+            <h2 class="h2"><span data-i18n="galT1">Kako izgleda </span><em data-i18n="galEm">The R Pub</em></h2>
           </div>
           <a href="#" class="text-link arrow-link" data-i18n="galInsta">Više na Instagramu</a>
         </div>
@@ -214,8 +229,8 @@
           <button type="button" class="masonry__item h1" data-index="2"><img src="assets/jela/house-rules.jpg" alt="House rules" loading="lazy" data-i18n-attr="alt:g2"></button>
           <button type="button" class="masonry__item h4" data-index="3"><img src="assets/jela/avo-perfection.jpg" alt="Avo perfection" loading="lazy" data-i18n-attr="alt:g3"></button>
           <button type="button" class="masonry__item h2" data-index="4"><img src="assets/galerija/peciva-malina.jpg" alt="Rolnice sa malinom" loading="lazy" data-i18n-attr="alt:g4"></button>
-          <button type="button" class="masonry__item h3" data-index="5"><img src="assets/jela/velike/mirenza-torta.jpg" alt="Mirenza torta" loading="lazy" data-i18n-attr="alt:g5"></button>
-          <button type="button" class="masonry__item h1" data-index="6"><img src="assets/jela/mirenza-burger.jpg" alt="Mirenza Burger" loading="lazy" data-i18n-attr="alt:g6"></button>
+          <button type="button" class="masonry__item h3" data-index="5"><img src="assets/jela/velike/domaca-torta.jpg" alt="Domaća torta" loading="lazy" data-i18n-attr="alt:g5"></button>
+          <button type="button" class="masonry__item h1" data-index="6"><img src="assets/jela/r-pub-burger.jpg" alt="R Pub Burger" loading="lazy" data-i18n-attr="alt:g6"></button>
           <button type="button" class="masonry__item h4" data-index="7"><img src="assets/jela/velike/cedjena-pomorandza.jpg" alt="Ceđena pomorandža" loading="lazy" data-i18n-attr="alt:g7"></button>
           <button type="button" class="masonry__item h1" data-index="8"><img src="assets/jela/velike/strawberry-matcha.jpg" alt="Strawberry Matcha" loading="lazy" data-i18n-attr="alt:g8"></button>
           <button type="button" class="masonry__item h3" data-index="9"><img src="assets/galerija/poslastice.jpg" alt="Čokoladne rolnice" loading="lazy" data-i18n-attr="alt:g9"></button>
@@ -229,7 +244,7 @@
     <section class="section section--ink dark reveal">
       <div class="wrap">
         <p class="label" data-i18n="proofLabel">Brojke</p>
-        <h2 class="h2"><span data-i18n="proofT1">Mirenza </span><em data-i18n="proofEm">u brojkama</em></h2>
+        <h2 class="h2"><span data-i18n="proofT1">The R Pub </span><em data-i18n="proofEm">u brojkama</em></h2>
         <!-- Demo brojke (izmišljene): ocenu, broj recenzija i godine upisuje script.js, a brojač ih podiže od nule -->
         <div class="proof">
           <div class="proof__item">
@@ -330,11 +345,11 @@
               </li>
               <li>
                 <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-                <div><span class="contact__key">Email</span><a href="mailto:kontakt@mirenza.rs">kontakt@mirenza.rs</a></div>
+                <div><span class="contact__key">Email</span><a href="mailto:kontakt@therpub.com">kontakt@therpub.com</a></div>
               </li>
               <li>
                 <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
-                <div><span class="contact__key">Instagram</span><a href="#">@mirenza</a></div>
+                <div><span class="contact__key">Instagram</span><a href="https://instagram.com/therpub_novisad/" target="_blank" rel="noopener">@therpub_novisad</a></div>
               </li>
               <li>
                 <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
@@ -401,8 +416,8 @@
     <div class="wrap">
       <div class="footer__grid">
         <div>
-          <a href="#top" class="logo logo--footer" aria-label="Mirenza">MIRENZA<span class="logo__dot" aria-hidden="true"></span></a>
-          <p class="footer__name">Mirenza Foods &amp; Coffee</p>
+          <a href="#top" class="logo logo--img logo--footer" aria-label="The R Pub"><img src="assets/logo-light.svg" alt="The R Pub" width="210" height="56"></a>
+          <p class="footer__name">The R Pub · Novi Sad</p>
         </div>
         <div>
           <p class="footer__key" data-i18n="kAddr">Adresa</p>
@@ -414,17 +429,12 @@
         </div>
         <div>
           <p class="footer__key" data-i18n="kContact">Kontakt</p>
-          <p><a href="#kontakt" data-i18n="phoneLand">021/000-0000</a><br><a href="#">Instagram</a></p>
+          <p><a href="#kontakt" data-i18n="phoneLand">021/000-0000</a><br><a href="https://instagram.com/therpub_novisad/" target="_blank" rel="noopener">Instagram</a></p>
         </div>
       </div>
-      <p class="footer__copy">© Mirenza Foods &amp; Coffee · <span data-i18n="demoNote">Demo sajt za portfolio, Mirenza je izmišljen lokal.</span></p>
+      <p class="footer__copy">© The R Pub · <span data-i18n="demoNote">Demo predlog sajta za The R Pub.</span></p>
     </div>
   </footer>
-
-  <div class="mobile-bar">
-    <a href="#kontakt" class="btn" data-i18n="call">Pozovi nas</a>
-    <a href="#" class="btn btn--outline-light" data-i18n="mbarWolt">Poruči na Woltu</a>
-  </div>
 
   <!-- Popup jela iz menija: sadržaj upisuje script.js (openDish) -->
   <dialog class="dish-modal" id="dish-modal" aria-labelledby="dm-name">

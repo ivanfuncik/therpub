@@ -20,10 +20,10 @@ iced-ube-latte.jpg  https://unsplash.com/photos/white-ceramic-cup-with-heart-des
 ice-mocha.jpg  https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-qJlGIllS0Zg
 miami-burrito.jpg  https://unsplash.com/photos/brown-bread-on-white-ceramic-plate-kp8vmhqytuM
 middle-east-chicken.jpg  https://unsplash.com/photos/a-blue-plate-topped-with-meat-and-vegetables-2EhrT8L_IWo
-mirenza-isotonic.jpg  https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-CCowelQ2pLw
-mirenza-isotonic-2-0.jpg  https://unsplash.com/photos/clear-drinking-glass-full-of-orange-liquid-wCml4tvK-Yg
-mirenza-matcha.jpg  https://unsplash.com/photos/white-ceramic-teacup-filled-of-matcha-tea-Z-hvocTfR_s
-mirenza-torta.jpg  https://unsplash.com/photos/three-sweet-cinnamon-rolls-on-a-black-plate-7Qv51sxpghM
+r-isotonic.jpg  https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-CCowelQ2pLw
+r-isotonic-2-0.jpg  https://unsplash.com/photos/clear-drinking-glass-full-of-orange-liquid-wCml4tvK-Yg
+r-matcha.jpg  https://unsplash.com/photos/white-ceramic-teacup-filled-of-matcha-tea-Z-hvocTfR_s
+domaca-torta.jpg  https://unsplash.com/photos/three-sweet-cinnamon-rolls-on-a-black-plate-7Qv51sxpghM
 pistaccino.jpg  https://unsplash.com/photos/croissant-filled-with-green-cream-and-dusted-with-powdered-sugar-kelSrcSZHZs
 potaz-dana.jpg  https://unsplash.com/photos/green-soup-in-white-ceramic-bowl-C9GB-cCSRsM
 protein-coffee.jpg  https://unsplash.com/photos/a-jar-of-protein-powder-next-to-a-scoop-of-powder-R23MqZKCBcM
